@@ -4,7 +4,15 @@
 
 | | |
 |---|---|
-| **Son Sürüm** | `2.4.5` — 07 Aralık 2026 |
+| **Son Sürüm** | `2.4.6` — 07 Aralık 2026 |
+
+---
+
+<a id="v2-4-6"></a>
+## 2.4.6 — 07 Aralık 2026
+
+### Ufak değişiklikler
+- Çıkış cihazı değiştikten sonra ses değiştirmeye çalışınca değişmeme sorunu çözüldü
 
 ---
 
@@ -639,15 +647,5 @@
 =======
 - Çeşitli küçük düzenlemeler yapıldı.
 >>>>>>> d7a3c5a0d7fee5984c4f72e8dfd5efe628e4c987
-
-
-
-
-
-
-
-
-
-
 
 

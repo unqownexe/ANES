@@ -1,7 +1,7 @@
 {
-    "lastVersion":  "1.2.1",
-    "lastUpdate":  "25 November 2026",
-    "lastUpdTimestamp":  "1795605617697",
+    "lastVersion":  "1.2.3",
+    "lastUpdate":  "07 December 2026",
+    "lastUpdTimestamp":  "1796646533909",
     "VersionDetails":  {
                            "1.1.0":  {
                                          "mandatory":  true,
@@ -23,6 +23,13 @@
                                          "releaseType":  "Stable",
                                          "downloadLink":  "https://github.com/unqownexe/ANES/raw/refs/heads/main/Phone/Downloads/ANESPhone-1.2.1.apk",
                                          "description":  "Hakkında \u003e Sürüm artık sabit 1.0 değil; Farklı bir oturumdayken arkadaki noktalar başka bir oturumdan geçiyordu - çözüldü.."
+                                     },
+                           "1.2.3":  {
+                                         "mandatory":  true,
+                                         "updatedAt":  1796646533909,
+                                         "releaseType":  "Stable",
+                                         "downloadLink":  "https://github.com/unqownexe/ANES/raw/refs/heads/main/Phone/Downloads/ANESPhone-1.2.3.apk",
+                                         "description":  "Medya kısmında 2 parmak yukarı aşağı ses arttırma / azaltma özelliği eklendi.; 3 Parmak sağa sola parça değişme tersti, düzeltildi ve değişme eşiği değiştirildi"
                                      }
                        }
 }

@@ -1,7 +1,7 @@
 {
-    "lastVersion": "2.4.5",
+    "lastVersion": "2.4.6",
     "lastUpdate": "07 December 2026",
-    "lastUpdTimestamp": "1796640480193",
+    "lastUpdTimestamp": "1796646568986",
     "VersionDetails": {
         "1.0.0_to_1.1.6": {
             "releaseType": "Open Beta",
@@ -233,6 +233,13 @@
             "updatedAt": 1796640480193,
             "downloadLink": "https://github.com/unqownexe/ANES/raw/refs/heads/main/Main/Updates/Downloads/Webtelya-ANES-Setup-2.4.5.exe",
             "description": "Ayarlar > Spotify kısmında ufak bir tasarım hatası giderildi. - Spotify özelliği açılamıyordu."
+        },
+        "2.4.6": {
+            "releaseType": "Stable",
+            "mandatory": true,
+            "updatedAt": 1796646568986,
+            "downloadLink": "https://github.com/unqownexe/ANES/raw/refs/heads/main/Main/Updates/Downloads/Webtelya-ANES-Setup-2.4.6.exe",
+            "description": "Çıkış cihazı değiştikten sonra ses değiştirmeye çalışınca değişmeme sorunu çözüldü"
         }
     }
 }
