@@ -1,7 +1,7 @@
 {
-    "lastVersion": "2.4.6",
-    "lastUpdate": "07 December 2026",
-    "lastUpdTimestamp": "1796646568986",
+    "lastVersion": "2.4.7",
+    "lastUpdate": "08 December 2026",
+    "lastUpdTimestamp": "1796734107523",
     "VersionDetails": {
         "1.0.0_to_1.1.6": {
             "releaseType": "Open Beta",
@@ -240,6 +240,13 @@
             "updatedAt": 1796646568986,
             "downloadLink": "https://github.com/unqownexe/ANES/raw/refs/heads/main/Main/Updates/Downloads/Webtelya-ANES-Setup-2.4.6.exe",
             "description": "Çıkış cihazı değiştikten sonra ses değiştirmeye çalışınca değişmeme sorunu çözüldü"
+        },
+        "2.4.7": {
+            "releaseType": "Stable",
+            "mandatory": true,
+            "updatedAt": 1796734107523,
+            "downloadLink": "https://github.com/unqownexe/ANES/raw/refs/heads/main/Main/Updates/Downloads/Webtelya-ANES-Setup-2.4.7.exe",
+            "description": "Bazen şarkı değiştirme tuşuna basılmasına rağmen değişmeme sorunu çözüldü; Sözlerin takılma sorunu çözüldü; Telefon ekranında animasyonlar eklendi / buglu animasyonlar düzeltildi"
         }
     }
 }

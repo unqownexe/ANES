@@ -4,7 +4,17 @@
 
 | | |
 |---|---|
-| **Son Sürüm** | `2.4.6` — 07 Aralık 2026 |
+| **Son Sürüm** | `2.4.7` — 08 Aralık 2026 |
+
+---
+
+<a id="v2-4-7"></a>
+## 2.4.7 — 08 Aralık 2026
+
+### Küçük Güncelleme
+- Bazen şarkı değiştirme tuşuna basılmasına rağmen değişmeme sorunu çözüldü
+- Sözlerin takılma sorunu çözüldü
+- Telefon ekranında animasyonlar eklendi / buglu animasyonlar düzeltildi
 
 ---
 
@@ -647,5 +657,6 @@
 =======
 - Çeşitli küçük düzenlemeler yapıldı.
 >>>>>>> d7a3c5a0d7fee5984c4f72e8dfd5efe628e4c987
+
 
 
